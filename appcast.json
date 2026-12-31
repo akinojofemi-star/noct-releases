@@ -1,8 +1,8 @@
 {
-  "version": "1.0",
-  "build": 2,
-  "url": "https://github.com/akinojofemi-star/noct-releases/releases/download/v1.0-2/NOCT.zip",
-  "signature": "Ad0C06pmt5NZdErvds5mX4hsYt9r4S+zseJD2eUXmd67eq+5aMWTfdMmsMS21XHne+foWrX45X+gfACE4BvcDQ==",
-  "notes": "Find subtitles online (Subtitles panel \u203a Find Subtitles Online\u2026, with your own free OpenSubtitles key). NOCT now updates itself.",
+  "version": "1.1",
+  "build": 3,
+  "url": "https://github.com/akinojofemi-star/noct-releases/releases/download/v1.1-3/NOCT.zip",
+  "signature": "/35X37ncfpl2UPCVyCtn66RWNZAZSEq8tnTNChYsHyWnDW4c4V6KhMrHUKOkcQjxpk37lFY3zKN6PRkJL218Bg==",
+  "notes": "See a preview as you move along the timeline. More accurate colours and HDR for MKV, TS, AVI and WebM videos. Fixes a freeze when rewinding to the start of some videos.",
   "minimumSystemVersion": "15.0"
 }
